@@ -1,0 +1,13 @@
+.vscode
+*.exe
+*.obj
+*.o
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
